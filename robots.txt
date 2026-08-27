@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://croupier76.com/sitemap.xml
