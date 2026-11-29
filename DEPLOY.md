@@ -96,7 +96,7 @@ Fonts load from Google Fonts and Fontshare over CDN. Nothing else is external.
 
 ## Editing later
 
-`index.html` is plain HTML — the price, phone number, and specs are all readable text you can change in any editor. The phone number appears in several places as `+18434857711` (call and text links) and as `843-485-7711` (visible text). Search and replace both if it ever changes.
+`index.html` is plain HTML — the price, phone number, and specs are all readable text you can change in any editor. The phone number appears in several places as `+18039890031` (call and text links) and as `803-989-0031` (visible text). Search and replace both if it ever changes.
 
 ---
 
